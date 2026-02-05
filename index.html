@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>YouTube Clone</title>
+  </head>
+  <body>
+    <header>
+      <div class="left-section">
+        <div class="burger">☰</div>
+        <div class="logo">
+          <img src="logo.png" alt="" style="width: 130px; height: 40px" />
+        </div>
+      </div>
+      <div class="ss" style="display: flex; align-items: center">
+        <input type="text" class="search-box" placeholder="Search" />
+        <img
+          src="golos.png"
+          alt=""
+          style="
+            width: 30px;
+            height: 30px;
+            border-radius: 20px;
+            margin-left: 10px;
+            background-color: #fff;
+            width: 35px;
+            height: 35px;
+          "
+        />
+      </div>
+      <div class="right" style="display: flex; gap: 15px; margin-left: -150px">
+        <button
+          style="
+            display: flex;
+            align-items: center;
+            background-color: #2b2b2b;
+            color: #fff;
+            border-radius: 20px;
+            width: 100px;
+            height: 40px;
+            border: none;
+          "
+        >
+          <img src="plus.png" alt="" style="width: 30px; height: 30px" />Create
+        </button>
+        <img
+          src="notifications.png"
+          alt=""
+          style="width: 50px; height: 50px; margin-top: -8px"
+        />
+        <div
+          class="account"
+          style="
+            width: 32px;
+            height: 32px;
+            background: #c88bd9;
+            margin-top: 3px;
+            border-radius: 50%;
+          "
+        ></div>
+      </div>
+      <!-- <div class="header-right">
+        <button class="create-btn">+ Create</button>
+        <div class="notifications">🔔<span class="count">4</span></div>
+        <div class="profile-circle" id="profile-btn">A</div>
+      </div> -->
+
+      <div class="profile-dropdown" id="dropdown">
+        <div class="user-info">
+          <div class="profile-circle large">A</div>
+          <div style="line-height: 10px; margin-left: 10px">
+            <p>Altynai</p>
+            <p style="margin-top: -5px">@Altynai-y8j</p>
+            <a href="#" style="margin-top: -15px; font-size: 15px"
+              >View your channel</a
+            >
+          </div>
+        </div>
+        <hr />
+        <div
+          class="blmim"
+          style="display: flex; flex-direction: column; gap: 20px"
+        >
+          <div style="display: flex; align-items: center">
+            <img
+              src="google.png"
+              alt=""
+              style="width: 30px; height: 30px"
+            /><span>Google Account</span>
+          </div>
+          <div style="display: flex; align-items: center">
+            <img
+              src="google.png"
+              alt=""
+              style="width: 30px; height: 30px"
+            /><span>Google Account</span>
+          </div>
+          <div style="display: flex; align-items: center">
+            <img
+              src="google.png"
+              alt=""
+              style="width: 30px; height: 30px"
+            /><span>Google Account</span>
+          </div>
+          <div style="display: flex; align-items: center">
+            <img
+              src="google.png"
+              alt=""
+              style="width: 30px; height: 30px"
+            /><span>Google Account</span>
+          </div>
+        </div>
+        <!-- <span>Switch account</span>
+          <li>Sign out</li>
+          <hr />
+          <li>YouTube Studio</li>
+          <li>Settings</li>
+        </ul> -->
+      </div>
+    </header>
+
+    <div class="container">
+      <aside class="aside1">
+        <div
+          class="nav-item"
+          style="display: flex; flex-direction: column; margin-top: -15px"
+        >
+          <img src="home.png" alt="" style="width: 40px; height: 35px" /><span
+            style="font-size: 13px; margin-top: -15px"
+            >Home</span
+          >
+        </div>
+        <div
+          class="nav-item"
+          style="display: flex; flex-direction: column; margin-top: -15px"
+        >
+          <img src="reels.png" alt="" style="width: 40px; height: 35px" /><span
+            style="font-size: 13px; margin-top: -15px"
+            >Shorts</span
+          >
+        </div>
+        <div
+          class="nav-item"
+          style="display: flex; flex-direction: column; margin-top: -15px"
+        >
+          <img
+            src="subscriptions.png"
+            alt=""
+            style="width: 40px; height: 30px"
+          /><span style="font-size: 12px; margin-top: -15px; margin-left: 10px"
+            >Subscriptions</span
+          >
+        </div>
+        <div
+          class="nav-item"
+          style="display: flex; flex-direction: column; margin-top: -15px"
+        >
+          <img src="you.png" alt="" style="width: 30px; height: 27px" /><span
+            style="font-size: 13px; margin-top: -15px"
+            >You</span
+          >
+        </div>
+      </aside>
+      <aside class="aside2">
+        <div class="nav-item active">
+          <img src="home.png" alt="" /><span>Home</span>
+        </div>
+        <div class="nav-item">
+          <img src="reels.png" alt="" /><span>Shorts</span>
+        </div>
+        <div class="nav-item">
+          <img src="subscriptions.png" alt="" /><span>Subscriptions</span>
+        </div>
+
+        <hr />
+
+        <div class="section-title">You ❯</div>
+        <div class="nav-item">
+          <img src="history.png" alt="" /><span>History</span>
+        </div>
+        <div class="nav-item">
+          <img src="playlist.png" alt="" /><span>Playlists</span>
+        </div>
+        <div class="nav-item">
+          <img src="watchlater.png" alt="" /><span>Watch later</span>
+        </div>
+        <div class="nav-item">
+          <img src="liked.png" alt="" /><span>Liked videos</span>
+        </div>
+
+        <hr />
+
+        <div class="section-title">Subscriptions</div>
+        <div class="nav-item sub-item">
+          <div class="avatar" style="background: #555">K</div>
+          <span>Kurulus Osman</span>
+          <div class="dot"></div>
+        </div>
+        <div class="nav-item sub-item">
+          <div class="avatar" style="background: orange">G</div>
+          <span>Good Guy Clown</span>
+          <div class="dot"></div>
+        </div>
+      </aside>
+
+      <main>
+        <div class="categories">
+          <div
+            class="tag"
+            style="background: white; color: black"
+            data-type="all"
+          >
+            Барлығы
+          </div>
+          <div class="tag" data-type="music">Музыка</div>
+          <div class="tag" data-type="lanadelrey">Lana Del Rey</div>
+          <div class="tag" data-type="game">Gaming</div>
+          <div class="tag" data-type="live">Live</div>
+          <div class="tag" data-type="code">HTML</div>
+        </div>
+
+        <div class="video-grid">
+          <div class="card" data-category="code">
+            <div
+              class="thumb"
+              style="background: linear-gradient(to right, #6a11cb, #2575fc)"
+            ></div>
+            <b>Google AI Tool</b>
+          </div>
+          <div class="card" data-category="music">
+            <div class="thumb" style="background-image: url(img2.png)"></div>
+            <b>Sadraddin - Мені күт</b>
+          </div>
+          <div class="card" data-category="live">
+            <div class="thumb"></div>
+            <b>АЗАРТНИК 5 сезон</b>
+          </div>
+          <div class="card" data-category="code">
+            <div class="thumb" style="background-image: url(img3.png)"></div>
+            <b>Google AI Tool</b>
+          </div>
+          <div class="card" data-category="music">
+            <div class="thumb" style="background-image: url(img5.png)"></div>
+            <b>Sadraddin - Мені күт</b>
+          </div>
+          <div class="card" data-category="live">
+            <div class="thumb" style="background-image: url(img1.png)"></div>
+            <b>АЗАРТНИК 5 сезон</b>
+          </div>
+        </div>
+
+        <div class="shorts-title">🚀 <b>Shorts</b></div>
+        <div class="shorts-grid">
+          <div
+            class="short-card"
+            style="background-image: url(reels1.png)"
+          ></div>
+          <div
+            class="short-card"
+            style="background-image: url(reels2.png)"
+          ></div>
+          <div
+            class="short-card"
+            style="background-image: url(reels3.png)"
+          ></div>
+          <div
+            class="short-card"
+            style="background-image: url(reels4.png)"
+          ></div>
+          <div
+            class="short-card"
+            style="background-image: url(reels1.png)"
+          ></div>
+        </div>
+        <div class="video-grid">
+          <div class="card" data-category="code">
+            <div
+              class="thumb"
+              style="background: linear-gradient(to right, #6a11cb, #2575fc)"
+            ></div>
+            <b>Google AI Tool</b>
+          </div>
+          <div class="card" data-category="music">
+            <div class="thumb" style="background-image: url(img2.png)"></div>
+            <b>Sadraddin - Мені күт</b>
+          </div>
+          <div class="card" data-category="live">
+            <div class="thumb"></div>
+            <b>АЗАРТНИК 5 сезон</b>
+          </div>
+          <div class="card" data-category="code">
+            <div class="thumb" style="background-image: url(img3.png)"></div>
+            <b>Google AI Tool</b>
+          </div>
+          <div class="card" data-category="music">
+            <div class="thumb" style="background-image: url(img5.png)"></div>
+            <b>Sadraddin - Мені күт</b>
+          </div>
+          <div class="card" data-category="live">
+            <div class="thumb" style="background-image: url(img1.png)"></div>
+            <b>АЗАРТНИК 5 сезон</b>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+  <script src="index.js"></script>
+</html>
